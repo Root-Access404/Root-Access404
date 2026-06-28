@@ -1,13 +1,22 @@
+
 # Hi I'm Root-Access404
 
 ## About Me
-Computer Science student focused on Cloud Computing and DevOps Engineering.
+Aspiring Cloud & DevOps Engineer focused on building strong fundamentals in Linux, Cloud Computing, and programming.
 
-## Currently Learning
-- Linux system administration
+## Skills
+- Linux (Basics, Commands, Permissions)
 - Azure (AZ-104 preparation)
-- DSA using JavaScript,python
 - Git & GitHub
+- JavaScript 
+- Node.js (Basic backend development)
+
+## 📚 Currently Learning
+- Azure Cloud (AZ-104)
+- Linux System Administration
+- DevOps fundamentals
+- Data Structures & Algorithms
 
 ## Goal
-Become a Cloud / DevOps Engineer with strong practical skills in Linux, Cloud, and Automation.
+To become a Cloud / DevOps Engineer with strong practical skills in Linux, Cloud, and Automation.
+
