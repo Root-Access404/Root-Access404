@@ -1,5 +1,5 @@
 
-# Hi I'm Dhanalaxmi B. Sutar
+# Hi I'm Dhanalaxmi Sutar
 
 ## About Me
 Aspiring Cloud & DevOps Engineer focused on building strong fundamentals in Linux, Cloud Computing, and programming.
