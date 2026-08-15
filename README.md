@@ -6,7 +6,7 @@ Aspiring Cloud & DevOps Engineer focused on building strong fundamentals in Linu
 
 ## Skills
 - Linux (Basics, Commands, Permissions)
-- Azure (AZ-900 preparation)
+- Azure (AZ-104 preparation)
 - Git & GitHub
 - JavaScript 
 - Node.js (Basic backend development)
