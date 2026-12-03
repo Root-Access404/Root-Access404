@@ -16,7 +16,7 @@ My interests include Backend Development, Cloud Computing, Computer Networking, 
 
 **Backend:** Node.js, Express.js, REST APIs, JWT Authentication
 
-**Frontend:** React.js, HTML, CSS, Bootstrap
+**Frontend:** React.js, HTML, CSS
 
 **Databases:** MongoDB, Mongoose, SQL
 
