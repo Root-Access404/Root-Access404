@@ -1,30 +1,71 @@
+# Hi, I'm Dhanalaxmi Sutar 
 
-# Hi I'm Dhanalaxmi Sutar
+### MCA Student | Backend Developer | Cloud & DevOps Enthusiast
 
-I'm a B.Sc. Computer Science graduate, currently studying for my **Master of Computer Applications (MCA)** and working as a **Software Developer Intern at Dezai**, a UAE-based company.
+I'm a Computer Science graduate currently pursuing my Master of Computer Applications (MCA).
 
-I'm focused on building my skills in **Cloud Computing, DevOps, and Computer Networking** through hands-on projects and practical learning.
+I enjoy building web applications, developing backend services, exploring AWS infrastructure, and understanding how applications are deployed and maintained.
 
-### Technical Skills
-- **Cloud:** AWS (EC2, IAM, VPC, Load Balancing, Auto Scaling, CloudWatch)
-- **Operating Systems:** Linux fundamentals, Windows
-- **Networking:** TCP/IP, DNS, DHCP, HTTP/HTTPS
-- **Programming:** Python, JavaScript
-- **Web Development:** React, Node.js, Express.js, REST APIs
-- **Databases:** MongoDB, SQL
-- **Tools:** Git, GitHub
+I completed a project-based Software Developer Internship at **DEZAI**, where I worked on MERN stack development and independent project development.
 
-### Projects
-- **[MERN Wishlist Application](https://github.com/Root-Access404/MERN-wishlist-Application)** — Full-stack application with CRUD functionality and REST APIs.
-- **Follow-Up Management Application** — Customer record management, authentication, and application deployment.
-- **AWS Infrastructure Lab** — Hands-on work with EC2, VPC, load balancing, and monitoring concepts.
+My interests include Backend Development, Cloud Computing, Computer Networking, and DevOps fundamentals.
 
-### Currently Learning
-Linux administration, networking, AWS infrastructure, Docker, CI/CD, and scripting.
+##  Technical Skills
 
-### Career Interests
-Cloud Engineering | Cloud Support | Cloud Operations | DevOps | Network Support
+**Programming:** JavaScript, Python, SQL
 
-I'm interested in opportunities where I can apply my technical knowledge, solve real-world problems, and continue growing as an engineer.
+**Backend:** Node.js, Express.js, REST APIs, JWT Authentication
 
-**GitHub:** [Root-Access404](https://github.com/Root-Access404)
+**Frontend:** React.js, HTML, CSS, Bootstrap
+
+**Databases:** MongoDB, Mongoose, SQL
+
+**Messaging:** RabbitMQ fundamentals
+
+**Cloud:** AWS EC2, IAM, VPC, Load Balancing, Auto Scaling, CloudWatch
+
+**DevOps & Systems:** Linux fundamentals, Docker fundamentals, CI/CD concepts, Shell Scripting
+
+**Networking:** TCP/IP, DNS, DHCP, HTTP/HTTPS
+
+**Tools:** Git, GitHub, VS Code, Thunder Client
+
+##  Featured Projects
+
+### 1. SafetyNet – Webhook Delivery Platform
+A webhook delivery platform using Node.js, Express, MongoDB and RabbitMQ. Includes JWT authentication, asynchronous event processing, automatic retries and Dead Letter Queue handling.
+
+[View Repository](https://github.com/Root-Access404/SafetyNet)
+
+### 2. MERN Wishlist Application
+A full-stack application built using React, Node.js, Express and MongoDB, featuring CRUD functionality and REST API integration.
+
+[View Repository](https://github.com/Root-Access404/MERN-wishlist-Application)
+
+### 3. Follow-up Management Application
+A customer follow-up management application with authentication and frontend/backend deployment using Vercel and Render.
+
+[View Repository](https://github.com/Root-Access404/Follow-up)
+
+### 4. AWS Infrastructure Lab – EcoCloud
+Hands-on exploration of AWS infrastructure involving EC2, VPC, load balancing, Auto Scaling and CloudWatch monitoring.
+
+## Currently Learning
+
+- Linux administration and shell scripting
+- AWS infrastructure and cloud operations
+- Docker and containerization
+- CI/CD fundamentals
+- Backend development and API design
+- Computer networking and troubleshooting
+
+##  Career Interests
+
+Backend Development | Full-Stack Development | Cloud Engineering | Cloud Support | Cloud Operations | DevOps
+
+I'm interested in opportunities where I can build practical solutions, solve real-world technical problems, and continue growing as a software and cloud engineer.
+
+##  Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/dhanalaxmi-sutar-63a90336b)
+- [GitHub](https://github.com/Root-Access404)
