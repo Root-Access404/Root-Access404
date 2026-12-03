@@ -45,8 +45,8 @@ A full-stack application built using React, Node.js, Express and MongoDB, featur
 ### 3. Follow-up Management Application
 A customer follow-up management application with authentication and frontend/backend deployment using Vercel and Render.
 
--**Live Demo:** [View Application](https://follow-up-sooty.vercel.app/)
-- **Source Code:** [GitHub Repository](https://github.com/Root-Access404/Follow-up)
+
+   [View Repository](https://github.com/Root-Access404/Follow-up)
 
 ### 4. AWS Infrastructure Lab – EcoCloud
 Hands-on exploration of AWS infrastructure involving EC2, VPC, load balancing, Auto Scaling and CloudWatch monitoring.
